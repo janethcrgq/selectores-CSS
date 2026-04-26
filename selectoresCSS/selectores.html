@@ -1,0 +1,35 @@
+<html> 
+  <body> 
+    <script> 
+
+        //Encontrar todos los divs 
+        console.log(document.querySelectorAll("div"))
+
+        //Encontrar las cajas de texto del login
+        console.log(document.querySelectorAll("input[type='text']"))
+
+        console.log(document.querySelectorAll("input[type='text'], input[type='password']"))
+
+        //Encontrar los links que su href inicia con "javascript"
+        console.log(document.querySelectorAll("[href^='javascript']"))
+
+        //Encontrar todos los inputs de tipo hidden
+        console.log(document.querySelectorAll("input[type='hidden']"))
+
+        //Encontrar todos los divs que son hijos directos de divs con la clase "modal"
+        console.log(document.querySelectorAll("div.modal > div"))
+        console.log(document.querySelector("div.modal"))
+
+        //Encontrar los divs vacíos
+        console.log(document.querySelectorAll("div:empty"))
+
+
+        //Encontrar los divs que están en celdas de tablas que están adentro de tablas
+        console.log(document.querySelectorAll("table td div"))
+
+        //Encontrar todos los elementos que su atributo width esté dado por porcentaje.
+        console.log(document.querySelectorAll("[width$='%']"))
+        
+      </script>
+    </body>
+</html>
